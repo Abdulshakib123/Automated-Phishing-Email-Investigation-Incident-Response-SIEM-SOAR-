@@ -1,0 +1,60 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*credentials*.json
+*credentials*.xml
+*api_key*
+*api_token*
+shuffle_api.xml
+splunk_hec.xml
+
+# TLS certificates and private keys
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+ssl/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Sensitive email data
+*.eml
+*.mbox
+raw_email_headers/
+raw_emails/
+
+# Unsanitized workflow exports
+raw_exports/
+*unsanitized*.json
+Email Phishing Investigation - SOC.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
