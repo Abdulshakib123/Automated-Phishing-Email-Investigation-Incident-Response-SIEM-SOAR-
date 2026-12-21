@@ -207,6 +207,57 @@ The Splunk dashboard provides:
 
 This project was developed for educational purposes and controlled cybersecurity investigations. Public threat intelligence indicators are used for reputation analysis. No unauthorized exploitation or active scanning is performed.
 
+---
+
+## Project Implementation Evidence
+
+### SOC Security Monitoring Dashboard
+
+![SOC Security Monitoring Dashboard](evidence/14-SOC-Monitoring-Dashboard.png)
+
+### Shuffle SOAR Automation Workflow
+
+![Shuffle SOAR Workflow](evidence/03-Shuffle-Workflow.png)
+
+### Automated Jira Incident
+
+![Jira Incident](evidence/09-Jira-Incident.png)
+
+### Implementation and Validation Screenshots
+
+| No. | Evidence | Screenshot |
+|---|---|---|
+| 01 | Splunk Detection | [View](evidence/01-Splunk-Detection.png) |
+| 02 | Scheduled Alert | [View](evidence/02-Splunk-Scheduled-Alert.png) |
+| 03 | Shuffle Workflow | [View](evidence/03-Shuffle-Workflow.png) |
+| 04 | Workflow Execution | [View](evidence/04-Shuffle-Successful-Execution.png) |
+| 05 | IOC Extraction | [View](evidence/05-IOC-Extraction.png) |
+| 06 | VirusTotal Enrichment | [View](evidence/06-VirusTotal-Enrichment.png) |
+| 07 | AbuseIPDB Enrichment | [View](evidence/07-AbuseIPDB-Enrichment.png) |
+| 08 | Risk Classification | [View](evidence/08-Risk-Classification.png) |
+| 09 | Jira Incident | [View](evidence/09-Jira-Incident.png) |
+| 10 | Investigation Report | [View](evidence/10-Investigation-Report.png) |
+| 11 | Secure HEC Connection | [View](evidence/11-Secure-HEC-Connection.png) |
+| 12 | Python Synchronization | [View](evidence/12-Python-Synchronization.png) |
+| 13 | Duplicate Prevention | [View](evidence/13-Duplicate-Prevention.png) |
+| 14 | SOC Monitoring Dashboard | [View](evidence/14-SOC-Monitoring-Dashboard.png) |
+| 15 | Email Header Analysis | [View](evidence/15-Email-Header-Analysis.png) |
+| 16 | Task Scheduler Configuration | [View](evidence/16-Task-Scheduler.png) |
+
+### Additional Project Documentation
+
+- [Detection Rules](Detection-Rule.md)
+- [Shuffle SOAR Workflow](Shuffle-Workflow.md)
+- [Incident Investigation](Incident-Investigation.md)
+- [Risk Classification](Risk-Classification.md)
+- [Testing and Validation](Testing-and-Validation.md)
+- [MITRE ATT&CK Mapping](MITRE-ATTACK-Mapping.md)
+- [Automation Scripts and Setup](scripts/README.md)
+- [Complete Evidence Directory](evidence/)
+
+> Evidence represents laboratory implementation and historical validation. Task Scheduler configuration does not independently establish successful unattended execution.
+
+
 ## Author
 
 **Abdul Shakib**
